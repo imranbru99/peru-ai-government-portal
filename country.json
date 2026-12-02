@@ -1,0 +1,420 @@
+{
+  "name": "Peru",
+  "slug": "peru",
+  "iso2": "PE",
+  "accent": "#D91023",
+  "capital": "Lima",
+  "officialName": "Republic of Peru",
+  "tagline": "Lima desks for the Fujimori presidency and the sector ministries",
+  "population": "About 34 million",
+  "departmentsOnline": 6,
+  "languages": [
+    "Spanish",
+    "Quechua"
+  ],
+  "heroVariant": "split",
+  "valueProps": [
+    "Names President Keiko Fujimori as head of the executive",
+    "Uses MINSA, MINEDU, SUNAT and MIDIS programmes such as Juntos and Qali Warma",
+    "Routes by department, province and district, from Lima and Arequipa to Cusco and Piura"
+  ],
+  "priorityServices": [
+    "minsa",
+    "minedu",
+    "mef",
+    "midis",
+    "mininter",
+    "midagri"
+  ],
+  "nationalFocus": "SIS, SUNAT and MIDIS programmes, routed by department, province and district.",
+  "geo": {
+    "levels": [
+      "Department",
+      "Province",
+      "District"
+    ],
+    "regions": [
+      {
+        "name": "Lima",
+        "districts": [
+          {
+            "name": "Lima",
+            "areas": [
+              "Miraflores",
+              "San Isidro"
+            ]
+          },
+          {
+            "name": "Huarochirí",
+            "areas": [
+              "Matucana",
+              "Chosica"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Arequipa",
+        "districts": [
+          {
+            "name": "Arequipa",
+            "areas": [
+              "Cercado",
+              "Cayma"
+            ]
+          },
+          {
+            "name": "Camaná",
+            "areas": [
+              "Camaná",
+              "Ocoña"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Cusco",
+        "districts": [
+          {
+            "name": "Cusco",
+            "areas": [
+              "Cusco",
+              "Santiago"
+            ]
+          },
+          {
+            "name": "La Convención",
+            "areas": [
+              "Quillabamba",
+              "Santa Ana"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Piura",
+        "districts": [
+          {
+            "name": "Piura",
+            "areas": [
+              "Piura",
+              "Castilla"
+            ]
+          },
+          {
+            "name": "Sullana",
+            "areas": [
+              "Sullana",
+              "Marcavelica"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Presidential republic. The President is head of state and head of government and presides over the Council of Ministers.",
+  "executive": "President Keiko Sofía Fujimori Higuchi has led the executive since 2026. The Council of Ministers is chaired by the President of the Council of Ministers under her. Checked 2 December 2026.",
+  "repoDescription": "Peru citizen desk for President Keiko Fujimori's executive, including the Ministerio de Salud, SUNAT, and the Ministerio de Desarrollo e Inclusión Social.",
+  "sources": [
+    "https://www.gob.pe/",
+    "https://en.wikipedia.org/wiki/Keiko_Fujimori"
+  ],
+  "ministries": [
+    {
+      "slug": "minsa",
+      "name": "Ministerio de Salud",
+      "icon": "Stethoscope",
+      "description": "MINSA runs the health directorates and, with SIS, the public insurance affiliation residents show at hospitals and health posts.",
+      "services": [
+        {
+          "name": "SIS affiliation check",
+          "description": "Check whether a person is affiliated to the Seguro Integral de Salud."
+        },
+        {
+          "name": "Health-post file",
+          "description": "Open a file at the health post for your district."
+        },
+        {
+          "name": "Hospital referral",
+          "description": "Ask the health post for a referral into a hospital."
+        }
+      ],
+      "commonIssues": [
+        "Affiliation not found because the DNI was mistyped",
+        "File still held in another province",
+        "Referral has no post seal"
+      ],
+      "documentTips": [
+        "The DNI is required.",
+        "Bring the DNI and the previous card."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Check a SIS affiliation",
+          "steps": [
+            {
+              "title": "Quote the DNI",
+              "body": "A name search is not how SIS finds a person."
+            },
+            {
+              "title": "Name the district",
+              "body": "Miraflores and Cayma are different networks."
+            },
+            {
+              "title": "Keep the sealed slip",
+              "body": "Do not travel on an unsigned note."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "minedu",
+      "name": "Ministerio de Educación",
+      "icon": "GraduationCap",
+      "description": "MINEDU runs public schools, the education regions and the certificate records used for study and work.",
+      "services": [
+        {
+          "name": "Public-school place",
+          "description": "Ask the local education unit for a place in a public school."
+        },
+        {
+          "name": "Certificate verification",
+          "description": "Ask for verification of a secondary certificate."
+        },
+        {
+          "name": "Qali Warma school query",
+          "description": "Ask whether a named public school is on the Qali Warma food programme."
+        }
+      ],
+      "commonIssues": [
+        "School says the district is outside its area",
+        "Certificate name differs from the DNI",
+        "Query has no school code"
+      ],
+      "documentTips": [
+        "The birth certificate and the parent's DNI are required.",
+        "Quote the school, the year and the student code."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Ask for a public-school place",
+          "steps": [
+            {
+              "title": "Start at the local unit",
+              "body": "A school cannot invent a place the unit has not confirmed."
+            },
+            {
+              "title": "Match the DNI",
+              "body": "A later name change needs the civil document."
+            },
+            {
+              "title": "Name the school",
+              "body": "A province name is not a school list."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "mef",
+      "name": "Ministerio de Economía y Finanzas",
+      "icon": "Receipt",
+      "description": "MEF steers SUNAT, which issues the RUC and handles income and sales-tax filings.",
+      "services": [
+        {
+          "name": "RUC registration",
+          "description": "Register a RUC with SUNAT for a person or a firm."
+        },
+        {
+          "name": "Tax-clearance request",
+          "description": "Request a clearance a public body has asked for."
+        },
+        {
+          "name": "Payment-receipt copy",
+          "description": "Ask SUNAT for a copy of a payment already made."
+        }
+      ],
+      "commonIssues": [
+        "Registration refused because the DNI does not match",
+        "Clearance older than the body's window",
+        "Copy requested without the order number"
+      ],
+      "documentTips": [
+        "The DNI and the name must agree.",
+        "Quote the RUC and the year."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Register a RUC",
+          "steps": [
+            {
+              "title": "Match the DNI",
+              "body": "SUNAT will not open a RUC on an unmatched name."
+            },
+            {
+              "title": "Quote the RUC",
+              "body": "A trade name can match more than one taxpayer."
+            },
+            {
+              "title": "Give the order number",
+              "body": "A month alone can match many payments."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "midis",
+      "name": "Ministerio de Desarrollo e Inclusión Social",
+      "icon": "HandHeart",
+      "description": "MIDIS runs social-inclusion programmes including Juntos and Pensión 65, separate from MINSA's clinical file.",
+      "services": [
+        {
+          "name": "Juntos enrolment",
+          "description": "Ask whether a household can enrol in Juntos in a named district."
+        },
+        {
+          "name": "Pensión 65 check",
+          "description": "Check a Pensión 65 file for an older person."
+        },
+        {
+          "name": "Programme payment complaint",
+          "description": "Report a missed MIDIS payment."
+        }
+      ],
+      "commonIssues": [
+        "Enrolment missing the DNI of the caregiver",
+        "File not found because the DNI was old",
+        "Complaint has no DNI and no month"
+      ],
+      "documentTips": [
+        "The caregiver's DNI and the children's birth certificates are required.",
+        "Quote the current DNI."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Ask about Juntos enrolment",
+          "steps": [
+            {
+              "title": "Name the district",
+              "body": "A department name does not place the household."
+            },
+            {
+              "title": "Quote the DNI",
+              "body": "A nickname will not find the pension."
+            },
+            {
+              "title": "Quote the month",
+              "body": "A general complaint with no month is closed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mininter",
+      "name": "Ministerio del Interior",
+      "icon": "Shield",
+      "description": "The interior ministry covers the national police framework and the background certificates residents need for work.",
+      "services": [
+        {
+          "name": "Background certificate",
+          "description": "Request a police background certificate for a stated purpose."
+        },
+        {
+          "name": "Lost-document report",
+          "description": "File a report before another ministry will replace a document."
+        },
+        {
+          "name": "Complaint follow-up",
+          "description": "Ask about a non-emergency complaint already filed."
+        }
+      ],
+      "commonIssues": [
+        "Purpose does not match the employer letter",
+        "Report missing the station and the date",
+        "Follow-up has no complaint number"
+      ],
+      "documentTips": [
+        "The letter must state the purpose.",
+        "Note both."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Request a background certificate",
+          "steps": [
+            {
+              "title": "Match the purpose",
+              "body": "A certificate for one use is not reused for another."
+            },
+            {
+              "title": "Keep the report number",
+              "body": "Education and SUNAT desks may ask for it."
+            },
+            {
+              "title": "Quote the number",
+              "body": "A neighbourhood nickname is not the file."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "midagri",
+      "name": "Ministerio de Desarrollo Agrario y Riego",
+      "icon": "Wheat",
+      "description": "MIDAGRI registers agricultural producers and irrigation-user rolls in Peru's departments and provinces.",
+      "services": [
+        {
+          "name": "Producer registration",
+          "description": "Register a holding with the agrarian agency for your province."
+        },
+        {
+          "name": "Irrigation-user request",
+          "description": "Ask to be listed on an irrigation-user roll."
+        },
+        {
+          "name": "Support-list check",
+          "description": "Ask whether a registered producer is on the current support list."
+        }
+      ],
+      "commonIssues": [
+        "Plot described only as near the highway",
+        "Roll closed for the season",
+        "Name missing after a district move"
+      ],
+      "documentTips": [
+        "Name the district and the crop.",
+        "Quote any existing producer number."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Register an agricultural holding",
+          "steps": [
+            {
+              "title": "Name the district",
+              "body": "The agency files by district."
+            },
+            {
+              "title": "Quote the producer number",
+              "body": "A new roll is not opened under a different spelling."
+            },
+            {
+              "title": "Update the district",
+              "body": "The list follows the registered district."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
